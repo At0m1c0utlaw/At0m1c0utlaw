@@ -30,7 +30,7 @@ I'm not tied to a single technology or a single field. If there's something inte
   <img src="assets/tool-powershell.png" alt="PowerShell" height="29">
   <img src="assets/tool-bash.png" alt="Bash" height="29">
   <img src="assets/tool-git.png" alt="Git" height="29">
-  <img src="assets/tool-ollama.png" alt="Ollama" height="29">
+  <img src="assets/tool-cee.png" alt="C/C+" height="29">
 </p>
 
 ## Research & projects
